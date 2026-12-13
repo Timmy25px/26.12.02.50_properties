@@ -1,0 +1,876 @@
+{
+  "version": "26.12.02.50",
+  "count": 90,
+  "items": [
+    {
+      "id": "voxelprime:stick",
+      "numeric_id": 1,
+      "name": "Bâton",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 0
+    },
+    {
+      "id": "voxelprime:coal",
+      "numeric_id": 2,
+      "name": "Charbon",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 19
+    },
+    {
+      "id": "voxelprime:charcoal",
+      "numeric_id": 3,
+      "name": "Fusain",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 19
+    },
+    {
+      "id": "voxelprime:raw_iron",
+      "numeric_id": 4,
+      "name": "Fer brut",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_ingot",
+      "numeric_id": 5,
+      "name": "Lingot de fer",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:raw_gold",
+      "numeric_id": 6,
+      "name": "Or brut",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 21
+    },
+    {
+      "id": "voxelprime:gold_ingot",
+      "numeric_id": 7,
+      "name": "Lingot d'or",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 21
+    },
+    {
+      "id": "voxelprime:diamond",
+      "numeric_id": 8,
+      "name": "Diamant",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:emerald",
+      "numeric_id": 9,
+      "name": "Émeraude",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 23
+    },
+    {
+      "id": "voxelprime:quartz",
+      "numeric_id": 10,
+      "name": "Quartz du Nether",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 6
+    },
+    {
+      "id": "voxelprime:flint",
+      "numeric_id": 11,
+      "name": "Silex",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 4
+    },
+    {
+      "id": "voxelprime:leather",
+      "numeric_id": 12,
+      "name": "Cuir",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 13
+    },
+    {
+      "id": "voxelprime:feather",
+      "numeric_id": 13,
+      "name": "Plume",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 9
+    },
+    {
+      "id": "voxelprime:string",
+      "numeric_id": 14,
+      "name": "Ficelle",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 9
+    },
+    {
+      "id": "voxelprime:bone",
+      "numeric_id": 15,
+      "name": "Os",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 9
+    },
+    {
+      "id": "voxelprime:gunpowder",
+      "numeric_id": 16,
+      "name": "Poudre à canon",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 3
+    },
+    {
+      "id": "voxelprime:slime_ball",
+      "numeric_id": 17,
+      "name": "Boule de slime",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 18
+    },
+    {
+      "id": "voxelprime:ender_pearl",
+      "numeric_id": 18,
+      "name": "Perle de l'Ender",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 25
+    },
+    {
+      "id": "voxelprime:blaze_rod",
+      "numeric_id": 19,
+      "name": "Bâton de Blaze",
+      "category": "material",
+      "value": 1,
+      "stack_size": 64,
+      "texture_tile": 24
+    },
+    {
+      "id": "voxelprime:nether_star",
+      "numeric_id": 20,
+      "name": "Étoile du Nether",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:golden_apple",
+      "numeric_id": 21,
+      "name": "Pomme dorée",
+      "category": "food",
+      "value": 4,
+      "stack_size": 64,
+      "texture_tile": 21
+    },
+    {
+      "id": "voxelprime:enchanted_golden_apple",
+      "numeric_id": 22,
+      "name": "Pomme dorée enchantée",
+      "category": "food",
+      "value": 8,
+      "stack_size": 64,
+      "texture_tile": 21
+    },
+    {
+      "id": "voxelprime:apple",
+      "numeric_id": 23,
+      "name": "Pomme",
+      "category": "food",
+      "value": 3,
+      "stack_size": 64,
+      "texture_tile": 18
+    },
+    {
+      "id": "voxelprime:bread",
+      "numeric_id": 24,
+      "name": "Pain",
+      "category": "food",
+      "value": 5,
+      "stack_size": 64,
+      "texture_tile": 17
+    },
+    {
+      "id": "voxelprime:cooked_porkchop",
+      "numeric_id": 25,
+      "name": "Côtelette cuite",
+      "category": "food",
+      "value": 8,
+      "stack_size": 64,
+      "texture_tile": 7
+    },
+    {
+      "id": "voxelprime:raw_porkchop",
+      "numeric_id": 26,
+      "name": "Côtelette crue",
+      "category": "food",
+      "value": 3,
+      "stack_size": 64,
+      "texture_tile": 7
+    },
+    {
+      "id": "voxelprime:cooked_beef",
+      "numeric_id": 27,
+      "name": "Steak grillé",
+      "category": "food",
+      "value": 8,
+      "stack_size": 64,
+      "texture_tile": 13
+    },
+    {
+      "id": "voxelprime:raw_beef",
+      "numeric_id": 28,
+      "name": "Bœuf cru",
+      "category": "food",
+      "value": 3,
+      "stack_size": 64,
+      "texture_tile": 13
+    },
+    {
+      "id": "voxelprime:cooked_chicken",
+      "numeric_id": 29,
+      "name": "Poulet rôti",
+      "category": "food",
+      "value": 6,
+      "stack_size": 64,
+      "texture_tile": 17
+    },
+    {
+      "id": "voxelprime:raw_chicken",
+      "numeric_id": 30,
+      "name": "Poulet cru",
+      "category": "food",
+      "value": 2,
+      "stack_size": 64,
+      "texture_tile": 9
+    },
+    {
+      "id": "voxelprime:baked_potato",
+      "numeric_id": 31,
+      "name": "Pomme de terre cuite",
+      "category": "food",
+      "value": 5,
+      "stack_size": 64,
+      "texture_tile": 6
+    },
+    {
+      "id": "voxelprime:carrot",
+      "numeric_id": 32,
+      "name": "Carotte",
+      "category": "food",
+      "value": 3,
+      "stack_size": 64,
+      "texture_tile": 8
+    },
+    {
+      "id": "voxelprime:melon_slice",
+      "numeric_id": 33,
+      "name": "Tranche de pastèque",
+      "category": "food",
+      "value": 2,
+      "stack_size": 64,
+      "texture_tile": 18
+    },
+    {
+      "id": "voxelprime:sweet_berries",
+      "numeric_id": 34,
+      "name": "Baies sucrées",
+      "category": "food",
+      "value": 2,
+      "stack_size": 64,
+      "texture_tile": 8
+    },
+    {
+      "id": "voxelprime:honey_bottle",
+      "numeric_id": 35,
+      "name": "Fiole de miel",
+      "category": "food",
+      "value": 6,
+      "stack_size": 64,
+      "texture_tile": 24
+    },
+    {
+      "id": "voxelprime:teleport_staff",
+      "numeric_id": 36,
+      "name": "Bâton de téléportation",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:compass",
+      "numeric_id": 37,
+      "name": "Boussole",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:clock",
+      "numeric_id": 38,
+      "name": "Horloge",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 21
+    },
+    {
+      "id": "voxelprime:bucket",
+      "numeric_id": 39,
+      "name": "Seau vide",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:water_bucket",
+      "numeric_id": 40,
+      "name": "Seau d'eau",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 11
+    },
+    {
+      "id": "voxelprime:lava_bucket",
+      "numeric_id": 41,
+      "name": "Seau de lave",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 12
+    },
+    {
+      "id": "voxelprime:torch",
+      "numeric_id": 42,
+      "name": "Torche",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 24
+    },
+    {
+      "id": "voxelprime:soul_torch",
+      "numeric_id": 43,
+      "name": "Torche d'âme",
+      "category": "utility",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 26
+    },
+    {
+      "id": "voxelprime:bow",
+      "numeric_id": 44,
+      "name": "Arc",
+      "category": "weapon",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 17
+    },
+    {
+      "id": "voxelprime:arrow",
+      "numeric_id": 45,
+      "name": "Flèche",
+      "category": "weapon",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 4
+    },
+    {
+      "id": "voxelprime:shield",
+      "numeric_id": 46,
+      "name": "Bouclier",
+      "category": "armor",
+      "value": 1,
+      "stack_size": 1,
+      "texture_tile": 17
+    },
+    {
+      "id": "voxelprime:wooden_pickaxe",
+      "numeric_id": 47,
+      "name": "Pioche en bois",
+      "category": "tool",
+      "tier": "wooden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:wooden_axe",
+      "numeric_id": 48,
+      "name": "Hache en bois",
+      "category": "tool",
+      "tier": "wooden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:wooden_shovel",
+      "numeric_id": 49,
+      "name": "Pioche-pelle en bois",
+      "category": "tool",
+      "tier": "wooden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:wooden_hoe",
+      "numeric_id": 50,
+      "name": "Houe en bois",
+      "category": "tool",
+      "tier": "wooden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:wooden_sword",
+      "numeric_id": 51,
+      "name": "Épée en bois",
+      "category": "weapon",
+      "tier": "wooden",
+      "attack_damage": 7,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:stone_pickaxe",
+      "numeric_id": 52,
+      "name": "Pioche en pierre",
+      "category": "tool",
+      "tier": "stone",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:stone_axe",
+      "numeric_id": 53,
+      "name": "Hache en pierre",
+      "category": "tool",
+      "tier": "stone",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:stone_shovel",
+      "numeric_id": 54,
+      "name": "Pioche-pelle en pierre",
+      "category": "tool",
+      "tier": "stone",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:stone_hoe",
+      "numeric_id": 55,
+      "name": "Houe en pierre",
+      "category": "tool",
+      "tier": "stone",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:stone_sword",
+      "numeric_id": 56,
+      "name": "Épée en pierre",
+      "category": "weapon",
+      "tier": "stone",
+      "attack_damage": 7,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_pickaxe",
+      "numeric_id": 57,
+      "name": "Pioche en fer",
+      "category": "tool",
+      "tier": "iron",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_axe",
+      "numeric_id": 58,
+      "name": "Hache en fer",
+      "category": "tool",
+      "tier": "iron",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_shovel",
+      "numeric_id": 59,
+      "name": "Pioche-pelle en fer",
+      "category": "tool",
+      "tier": "iron",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_hoe",
+      "numeric_id": 60,
+      "name": "Houe en fer",
+      "category": "tool",
+      "tier": "iron",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:iron_sword",
+      "numeric_id": 61,
+      "name": "Épée en fer",
+      "category": "weapon",
+      "tier": "iron",
+      "attack_damage": 7,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:golden_pickaxe",
+      "numeric_id": 62,
+      "name": "Pioche en or",
+      "category": "tool",
+      "tier": "golden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:golden_axe",
+      "numeric_id": 63,
+      "name": "Hache en or",
+      "category": "tool",
+      "tier": "golden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:golden_shovel",
+      "numeric_id": 64,
+      "name": "Pioche-pelle en or",
+      "category": "tool",
+      "tier": "golden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:golden_hoe",
+      "numeric_id": 65,
+      "name": "Houe en or",
+      "category": "tool",
+      "tier": "golden",
+      "attack_damage": 4,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:golden_sword",
+      "numeric_id": 66,
+      "name": "Épée en or",
+      "category": "weapon",
+      "tier": "golden",
+      "attack_damage": 7,
+      "mining_speed": 3.0,
+      "stack_size": 1,
+      "texture_tile": 20
+    },
+    {
+      "id": "voxelprime:diamond_pickaxe",
+      "numeric_id": 67,
+      "name": "Pioche en diamant",
+      "category": "tool",
+      "tier": "diamond",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:diamond_axe",
+      "numeric_id": 68,
+      "name": "Hache en diamant",
+      "category": "tool",
+      "tier": "diamond",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:diamond_shovel",
+      "numeric_id": 69,
+      "name": "Pioche-pelle en diamant",
+      "category": "tool",
+      "tier": "diamond",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:diamond_hoe",
+      "numeric_id": 70,
+      "name": "Houe en diamant",
+      "category": "tool",
+      "tier": "diamond",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:diamond_sword",
+      "numeric_id": 71,
+      "name": "Épée en diamant",
+      "category": "weapon",
+      "tier": "diamond",
+      "attack_damage": 7,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:netherite_pickaxe",
+      "numeric_id": 72,
+      "name": "Pioche en Netherite",
+      "category": "tool",
+      "tier": "netherite",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:netherite_axe",
+      "numeric_id": 73,
+      "name": "Hache en Netherite",
+      "category": "tool",
+      "tier": "netherite",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:netherite_shovel",
+      "numeric_id": 74,
+      "name": "Pioche-pelle en Netherite",
+      "category": "tool",
+      "tier": "netherite",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:netherite_hoe",
+      "numeric_id": 75,
+      "name": "Houe en Netherite",
+      "category": "tool",
+      "tier": "netherite",
+      "attack_damage": 4,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:netherite_sword",
+      "numeric_id": 76,
+      "name": "Épée en Netherite",
+      "category": "weapon",
+      "tier": "netherite",
+      "attack_damage": 7,
+      "mining_speed": 6.0,
+      "stack_size": 1,
+      "texture_tile": 22
+    },
+    {
+      "id": "voxelprime:relic_77",
+      "numeric_id": 77,
+      "name": "Relique ancienne #77",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_78",
+      "numeric_id": 78,
+      "name": "Relique ancienne #78",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_79",
+      "numeric_id": 79,
+      "name": "Relique ancienne #79",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_80",
+      "numeric_id": 80,
+      "name": "Relique ancienne #80",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_81",
+      "numeric_id": 81,
+      "name": "Relique ancienne #81",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_82",
+      "numeric_id": 82,
+      "name": "Relique ancienne #82",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_83",
+      "numeric_id": 83,
+      "name": "Relique ancienne #83",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_84",
+      "numeric_id": 84,
+      "name": "Relique ancienne #84",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_85",
+      "numeric_id": 85,
+      "name": "Relique ancienne #85",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_86",
+      "numeric_id": 86,
+      "name": "Relique ancienne #86",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_87",
+      "numeric_id": 87,
+      "name": "Relique ancienne #87",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_88",
+      "numeric_id": 88,
+      "name": "Relique ancienne #88",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_89",
+      "numeric_id": 89,
+      "name": "Relique ancienne #89",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    },
+    {
+      "id": "voxelprime:relic_90",
+      "numeric_id": 90,
+      "name": "Relique ancienne #90",
+      "category": "utility",
+      "value": 10,
+      "stack_size": 16,
+      "texture_tile": 34
+    }
+  ]
+}

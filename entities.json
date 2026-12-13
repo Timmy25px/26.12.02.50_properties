@@ -1,0 +1,1306 @@
+{
+  "version": "26.12.02.50",
+  "count": 100,
+  "entities": [
+    {
+      "id": "voxelprime:pig",
+      "numeric_id": 1,
+      "name": "Cochon",
+      "type": "passive",
+      "max_health": 10,
+      "speed": 2.2,
+      "hitbox": {
+        "width": 0.9,
+        "height": 0.9
+      },
+      "model": "voxelprime:pig"
+    },
+    {
+      "id": "voxelprime:sheep",
+      "numeric_id": 2,
+      "name": "Mouton",
+      "type": "passive",
+      "max_health": 8,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.9,
+        "height": 1.3
+      },
+      "model": "voxelprime:sheep"
+    },
+    {
+      "id": "voxelprime:cow",
+      "numeric_id": 3,
+      "name": "Vache",
+      "type": "passive",
+      "max_health": 10,
+      "speed": 2.0,
+      "hitbox": {
+        "width": 0.9,
+        "height": 1.4
+      },
+      "model": "voxelprime:cow"
+    },
+    {
+      "id": "voxelprime:chicken",
+      "numeric_id": 4,
+      "name": "Poulet",
+      "type": "passive",
+      "max_health": 4,
+      "speed": 2.5,
+      "hitbox": {
+        "width": 0.4,
+        "height": 0.7
+      },
+      "model": "voxelprime:chicken"
+    },
+    {
+      "id": "voxelprime:wolf",
+      "numeric_id": 5,
+      "name": "Loup",
+      "type": "neutral",
+      "max_health": 8,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.6,
+        "height": 0.85
+      },
+      "model": "voxelprime:wolf"
+    },
+    {
+      "id": "voxelprime:cat",
+      "numeric_id": 6,
+      "name": "Chat",
+      "type": "passive",
+      "max_health": 10,
+      "speed": 3.2,
+      "hitbox": {
+        "width": 0.6,
+        "height": 0.7
+      },
+      "model": "voxelprime:cat"
+    },
+    {
+      "id": "voxelprime:horse",
+      "numeric_id": 7,
+      "name": "Cheval",
+      "type": "passive",
+      "max_health": 20,
+      "speed": 4.5,
+      "hitbox": {
+        "width": 1.4,
+        "height": 1.6
+      },
+      "model": "voxelprime:horse"
+    },
+    {
+      "id": "voxelprime:fox",
+      "numeric_id": 8,
+      "name": "Renard",
+      "type": "passive",
+      "max_health": 10,
+      "speed": 3.4,
+      "hitbox": {
+        "width": 0.6,
+        "height": 0.7
+      },
+      "model": "voxelprime:fox"
+    },
+    {
+      "id": "voxelprime:bee",
+      "numeric_id": 9,
+      "name": "Abeille",
+      "type": "neutral",
+      "max_health": 6,
+      "speed": 2.8,
+      "hitbox": {
+        "width": 0.7,
+        "height": 0.6
+      },
+      "model": "voxelprime:bee"
+    },
+    {
+      "id": "voxelprime:zombie",
+      "numeric_id": 10,
+      "name": "Zombie",
+      "type": "hostile",
+      "max_health": 20,
+      "speed": 2.9,
+      "hitbox": {
+        "width": 0.6,
+        "height": 1.95
+      },
+      "model": "voxelprime:zombie"
+    },
+    {
+      "id": "voxelprime:skeleton",
+      "numeric_id": 11,
+      "name": "Squelette",
+      "type": "hostile",
+      "max_health": 20,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.6,
+        "height": 1.95
+      },
+      "model": "voxelprime:skeleton"
+    },
+    {
+      "id": "voxelprime:creeper",
+      "numeric_id": 12,
+      "name": "Creeper",
+      "type": "hostile",
+      "max_health": 20,
+      "speed": 2.8,
+      "hitbox": {
+        "width": 0.6,
+        "height": 1.7
+      },
+      "model": "voxelprime:creeper"
+    },
+    {
+      "id": "voxelprime:spider",
+      "numeric_id": 13,
+      "name": "Araignée",
+      "type": "hostile",
+      "max_health": 16,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 1.4,
+        "height": 0.9
+      },
+      "model": "voxelprime:spider"
+    },
+    {
+      "id": "voxelprime:enderman",
+      "numeric_id": 14,
+      "name": "Enderman",
+      "type": "neutral",
+      "max_health": 40,
+      "speed": 3.8,
+      "hitbox": {
+        "width": 0.6,
+        "height": 2.9
+      },
+      "model": "voxelprime:enderman"
+    },
+    {
+      "id": "voxelprime:iron_golem",
+      "numeric_id": 15,
+      "name": "Golem de fer",
+      "type": "neutral",
+      "max_health": 50,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 1.4,
+        "height": 2.7
+      },
+      "model": "voxelprime:iron_golem"
+    },
+    {
+      "id": "voxelprime:slime",
+      "numeric_id": 16,
+      "name": "Slime",
+      "type": "hostile",
+      "max_health": 12,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 1.0,
+        "height": 1.0
+      },
+      "model": "voxelprime:slime"
+    },
+    {
+      "id": "voxelprime:ethereal_spirit",
+      "numeric_id": 17,
+      "name": "Esprit éthéré",
+      "type": "neutral",
+      "max_health": 24,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.8,
+        "height": 1.8
+      },
+      "model": "voxelprime:ethereal_spirit"
+    },
+    {
+      "id": "voxelprime:entity_18_gardien",
+      "numeric_id": 18,
+      "name": "Gardien de Abîmes #18",
+      "type": "hostile",
+      "max_health": 30,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_18_gardien"
+    },
+    {
+      "id": "voxelprime:entity_19_rôdeur",
+      "numeric_id": 19,
+      "name": "Rôdeur de Éthéré #19",
+      "type": "neutral",
+      "max_health": 31,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_19_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_20_sentinelle",
+      "numeric_id": 20,
+      "name": "Sentinelle de Montagne #20",
+      "type": "passive",
+      "max_health": 32,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_20_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_21_esprit",
+      "numeric_id": 21,
+      "name": "Esprit de Océan #21",
+      "type": "hostile",
+      "max_health": 33,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_21_esprit"
+    },
+    {
+      "id": "voxelprime:entity_22_chasseur",
+      "numeric_id": 22,
+      "name": "Chasseur de Marais #22",
+      "type": "neutral",
+      "max_health": 34,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_22_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_23_voyageur",
+      "numeric_id": 23,
+      "name": "Voyageur de Savane #23",
+      "type": "passive",
+      "max_health": 35,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_23_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_24_gardien",
+      "numeric_id": 24,
+      "name": "Gardien de Mesa #24",
+      "type": "hostile",
+      "max_health": 36,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_24_gardien"
+    },
+    {
+      "id": "voxelprime:entity_25_rôdeur",
+      "numeric_id": 25,
+      "name": "Rôdeur de Forêt #25",
+      "type": "neutral",
+      "max_health": 37,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_25_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_26_sentinelle",
+      "numeric_id": 26,
+      "name": "Sentinelle de Volcan #26",
+      "type": "passive",
+      "max_health": 38,
+      "speed": 3.45,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_26_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_27_esprit",
+      "numeric_id": 27,
+      "name": "Esprit de Givre #27",
+      "type": "hostile",
+      "max_health": 39,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_27_esprit"
+    },
+    {
+      "id": "voxelprime:entity_28_chasseur",
+      "numeric_id": 28,
+      "name": "Chasseur de Caverne #28",
+      "type": "neutral",
+      "max_health": 12,
+      "speed": 3.75,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_28_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_29_voyageur",
+      "numeric_id": 29,
+      "name": "Voyageur de Ruine #29",
+      "type": "passive",
+      "max_health": 13,
+      "speed": 3.9,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_29_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_30_gardien",
+      "numeric_id": 30,
+      "name": "Gardien de Plaines #30",
+      "type": "hostile",
+      "max_health": 14,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_30_gardien"
+    },
+    {
+      "id": "voxelprime:entity_31_rôdeur",
+      "numeric_id": 31,
+      "name": "Rôdeur de Désert #31",
+      "type": "neutral",
+      "max_health": 15,
+      "speed": 1.95,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_31_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_32_sentinelle",
+      "numeric_id": 32,
+      "name": "Sentinelle de Taïga #32",
+      "type": "passive",
+      "max_health": 16,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_32_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_33_esprit",
+      "numeric_id": 33,
+      "name": "Esprit de Abîmes #33",
+      "type": "hostile",
+      "max_health": 17,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_33_esprit"
+    },
+    {
+      "id": "voxelprime:entity_34_chasseur",
+      "numeric_id": 34,
+      "name": "Chasseur de Éthéré #34",
+      "type": "neutral",
+      "max_health": 18,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_34_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_35_voyageur",
+      "numeric_id": 35,
+      "name": "Voyageur de Montagne #35",
+      "type": "passive",
+      "max_health": 19,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_35_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_36_gardien",
+      "numeric_id": 36,
+      "name": "Gardien de Océan #36",
+      "type": "hostile",
+      "max_health": 20,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_36_gardien"
+    },
+    {
+      "id": "voxelprime:entity_37_rôdeur",
+      "numeric_id": 37,
+      "name": "Rôdeur de Marais #37",
+      "type": "neutral",
+      "max_health": 21,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_37_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_38_sentinelle",
+      "numeric_id": 38,
+      "name": "Sentinelle de Savane #38",
+      "type": "passive",
+      "max_health": 22,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_38_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_39_esprit",
+      "numeric_id": 39,
+      "name": "Esprit de Mesa #39",
+      "type": "hostile",
+      "max_health": 23,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_39_esprit"
+    },
+    {
+      "id": "voxelprime:entity_40_chasseur",
+      "numeric_id": 40,
+      "name": "Chasseur de Forêt #40",
+      "type": "neutral",
+      "max_health": 24,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_40_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_41_voyageur",
+      "numeric_id": 41,
+      "name": "Voyageur de Volcan #41",
+      "type": "passive",
+      "max_health": 25,
+      "speed": 3.45,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_41_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_42_gardien",
+      "numeric_id": 42,
+      "name": "Gardien de Givre #42",
+      "type": "hostile",
+      "max_health": 26,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_42_gardien"
+    },
+    {
+      "id": "voxelprime:entity_43_rôdeur",
+      "numeric_id": 43,
+      "name": "Rôdeur de Caverne #43",
+      "type": "neutral",
+      "max_health": 27,
+      "speed": 3.75,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_43_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_44_sentinelle",
+      "numeric_id": 44,
+      "name": "Sentinelle de Ruine #44",
+      "type": "passive",
+      "max_health": 28,
+      "speed": 3.9,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_44_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_45_esprit",
+      "numeric_id": 45,
+      "name": "Esprit de Plaines #45",
+      "type": "hostile",
+      "max_health": 29,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_45_esprit"
+    },
+    {
+      "id": "voxelprime:entity_46_chasseur",
+      "numeric_id": 46,
+      "name": "Chasseur de Désert #46",
+      "type": "neutral",
+      "max_health": 30,
+      "speed": 1.95,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_46_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_47_voyageur",
+      "numeric_id": 47,
+      "name": "Voyageur de Taïga #47",
+      "type": "passive",
+      "max_health": 31,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_47_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_48_gardien",
+      "numeric_id": 48,
+      "name": "Gardien de Abîmes #48",
+      "type": "hostile",
+      "max_health": 32,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_48_gardien"
+    },
+    {
+      "id": "voxelprime:entity_49_rôdeur",
+      "numeric_id": 49,
+      "name": "Rôdeur de Éthéré #49",
+      "type": "neutral",
+      "max_health": 33,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_49_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_50_sentinelle",
+      "numeric_id": 50,
+      "name": "Sentinelle de Montagne #50",
+      "type": "passive",
+      "max_health": 34,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_50_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_51_esprit",
+      "numeric_id": 51,
+      "name": "Esprit de Océan #51",
+      "type": "hostile",
+      "max_health": 35,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_51_esprit"
+    },
+    {
+      "id": "voxelprime:entity_52_chasseur",
+      "numeric_id": 52,
+      "name": "Chasseur de Marais #52",
+      "type": "neutral",
+      "max_health": 36,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_52_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_53_voyageur",
+      "numeric_id": 53,
+      "name": "Voyageur de Savane #53",
+      "type": "passive",
+      "max_health": 37,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_53_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_54_gardien",
+      "numeric_id": 54,
+      "name": "Gardien de Mesa #54",
+      "type": "hostile",
+      "max_health": 38,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_54_gardien"
+    },
+    {
+      "id": "voxelprime:entity_55_rôdeur",
+      "numeric_id": 55,
+      "name": "Rôdeur de Forêt #55",
+      "type": "neutral",
+      "max_health": 39,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_55_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_56_sentinelle",
+      "numeric_id": 56,
+      "name": "Sentinelle de Volcan #56",
+      "type": "passive",
+      "max_health": 12,
+      "speed": 3.45,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_56_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_57_esprit",
+      "numeric_id": 57,
+      "name": "Esprit de Givre #57",
+      "type": "hostile",
+      "max_health": 13,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_57_esprit"
+    },
+    {
+      "id": "voxelprime:entity_58_chasseur",
+      "numeric_id": 58,
+      "name": "Chasseur de Caverne #58",
+      "type": "neutral",
+      "max_health": 14,
+      "speed": 3.75,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_58_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_59_voyageur",
+      "numeric_id": 59,
+      "name": "Voyageur de Ruine #59",
+      "type": "passive",
+      "max_health": 15,
+      "speed": 3.9,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_59_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_60_gardien",
+      "numeric_id": 60,
+      "name": "Gardien de Plaines #60",
+      "type": "hostile",
+      "max_health": 16,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_60_gardien"
+    },
+    {
+      "id": "voxelprime:entity_61_rôdeur",
+      "numeric_id": 61,
+      "name": "Rôdeur de Désert #61",
+      "type": "neutral",
+      "max_health": 17,
+      "speed": 1.95,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_61_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_62_sentinelle",
+      "numeric_id": 62,
+      "name": "Sentinelle de Taïga #62",
+      "type": "passive",
+      "max_health": 18,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_62_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_63_esprit",
+      "numeric_id": 63,
+      "name": "Esprit de Abîmes #63",
+      "type": "hostile",
+      "max_health": 19,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_63_esprit"
+    },
+    {
+      "id": "voxelprime:entity_64_chasseur",
+      "numeric_id": 64,
+      "name": "Chasseur de Éthéré #64",
+      "type": "neutral",
+      "max_health": 20,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_64_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_65_voyageur",
+      "numeric_id": 65,
+      "name": "Voyageur de Montagne #65",
+      "type": "passive",
+      "max_health": 21,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_65_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_66_gardien",
+      "numeric_id": 66,
+      "name": "Gardien de Océan #66",
+      "type": "hostile",
+      "max_health": 22,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_66_gardien"
+    },
+    {
+      "id": "voxelprime:entity_67_rôdeur",
+      "numeric_id": 67,
+      "name": "Rôdeur de Marais #67",
+      "type": "neutral",
+      "max_health": 23,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_67_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_68_sentinelle",
+      "numeric_id": 68,
+      "name": "Sentinelle de Savane #68",
+      "type": "passive",
+      "max_health": 24,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_68_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_69_esprit",
+      "numeric_id": 69,
+      "name": "Esprit de Mesa #69",
+      "type": "hostile",
+      "max_health": 25,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_69_esprit"
+    },
+    {
+      "id": "voxelprime:entity_70_chasseur",
+      "numeric_id": 70,
+      "name": "Chasseur de Forêt #70",
+      "type": "neutral",
+      "max_health": 26,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_70_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_71_voyageur",
+      "numeric_id": 71,
+      "name": "Voyageur de Volcan #71",
+      "type": "passive",
+      "max_health": 27,
+      "speed": 3.45,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_71_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_72_gardien",
+      "numeric_id": 72,
+      "name": "Gardien de Givre #72",
+      "type": "hostile",
+      "max_health": 28,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_72_gardien"
+    },
+    {
+      "id": "voxelprime:entity_73_rôdeur",
+      "numeric_id": 73,
+      "name": "Rôdeur de Caverne #73",
+      "type": "neutral",
+      "max_health": 29,
+      "speed": 3.75,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_73_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_74_sentinelle",
+      "numeric_id": 74,
+      "name": "Sentinelle de Ruine #74",
+      "type": "passive",
+      "max_health": 30,
+      "speed": 3.9,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_74_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_75_esprit",
+      "numeric_id": 75,
+      "name": "Esprit de Plaines #75",
+      "type": "hostile",
+      "max_health": 31,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_75_esprit"
+    },
+    {
+      "id": "voxelprime:entity_76_chasseur",
+      "numeric_id": 76,
+      "name": "Chasseur de Désert #76",
+      "type": "neutral",
+      "max_health": 32,
+      "speed": 1.95,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_76_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_77_voyageur",
+      "numeric_id": 77,
+      "name": "Voyageur de Taïga #77",
+      "type": "passive",
+      "max_health": 33,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_77_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_78_gardien",
+      "numeric_id": 78,
+      "name": "Gardien de Abîmes #78",
+      "type": "hostile",
+      "max_health": 34,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_78_gardien"
+    },
+    {
+      "id": "voxelprime:entity_79_rôdeur",
+      "numeric_id": 79,
+      "name": "Rôdeur de Éthéré #79",
+      "type": "neutral",
+      "max_health": 35,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_79_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_80_sentinelle",
+      "numeric_id": 80,
+      "name": "Sentinelle de Montagne #80",
+      "type": "passive",
+      "max_health": 36,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_80_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_81_esprit",
+      "numeric_id": 81,
+      "name": "Esprit de Océan #81",
+      "type": "hostile",
+      "max_health": 37,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_81_esprit"
+    },
+    {
+      "id": "voxelprime:entity_82_chasseur",
+      "numeric_id": 82,
+      "name": "Chasseur de Marais #82",
+      "type": "neutral",
+      "max_health": 38,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_82_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_83_voyageur",
+      "numeric_id": 83,
+      "name": "Voyageur de Savane #83",
+      "type": "passive",
+      "max_health": 39,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_83_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_84_gardien",
+      "numeric_id": 84,
+      "name": "Gardien de Mesa #84",
+      "type": "hostile",
+      "max_health": 12,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_84_gardien"
+    },
+    {
+      "id": "voxelprime:entity_85_rôdeur",
+      "numeric_id": 85,
+      "name": "Rôdeur de Forêt #85",
+      "type": "neutral",
+      "max_health": 13,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_85_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_86_sentinelle",
+      "numeric_id": 86,
+      "name": "Sentinelle de Volcan #86",
+      "type": "passive",
+      "max_health": 14,
+      "speed": 3.45,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_86_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_87_esprit",
+      "numeric_id": 87,
+      "name": "Esprit de Givre #87",
+      "type": "hostile",
+      "max_health": 15,
+      "speed": 3.6,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_87_esprit"
+    },
+    {
+      "id": "voxelprime:entity_88_chasseur",
+      "numeric_id": 88,
+      "name": "Chasseur de Caverne #88",
+      "type": "neutral",
+      "max_health": 16,
+      "speed": 3.75,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_88_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_89_voyageur",
+      "numeric_id": 89,
+      "name": "Voyageur de Ruine #89",
+      "type": "passive",
+      "max_health": 17,
+      "speed": 3.9,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_89_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_90_gardien",
+      "numeric_id": 90,
+      "name": "Gardien de Plaines #90",
+      "type": "hostile",
+      "max_health": 18,
+      "speed": 1.8,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_90_gardien"
+    },
+    {
+      "id": "voxelprime:entity_91_rôdeur",
+      "numeric_id": 91,
+      "name": "Rôdeur de Désert #91",
+      "type": "neutral",
+      "max_health": 19,
+      "speed": 1.95,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_91_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_92_sentinelle",
+      "numeric_id": 92,
+      "name": "Sentinelle de Taïga #92",
+      "type": "passive",
+      "max_health": 20,
+      "speed": 2.1,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_92_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_93_esprit",
+      "numeric_id": 93,
+      "name": "Esprit de Abîmes #93",
+      "type": "hostile",
+      "max_health": 21,
+      "speed": 2.25,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_93_esprit"
+    },
+    {
+      "id": "voxelprime:entity_94_chasseur",
+      "numeric_id": 94,
+      "name": "Chasseur de Éthéré #94",
+      "type": "neutral",
+      "max_health": 22,
+      "speed": 2.4,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_94_chasseur"
+    },
+    {
+      "id": "voxelprime:entity_95_voyageur",
+      "numeric_id": 95,
+      "name": "Voyageur de Montagne #95",
+      "type": "passive",
+      "max_health": 23,
+      "speed": 2.55,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_95_voyageur"
+    },
+    {
+      "id": "voxelprime:entity_96_gardien",
+      "numeric_id": 96,
+      "name": "Gardien de Océan #96",
+      "type": "hostile",
+      "max_health": 24,
+      "speed": 2.7,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_96_gardien"
+    },
+    {
+      "id": "voxelprime:entity_97_rôdeur",
+      "numeric_id": 97,
+      "name": "Rôdeur de Marais #97",
+      "type": "neutral",
+      "max_health": 25,
+      "speed": 2.85,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_97_rôdeur"
+    },
+    {
+      "id": "voxelprime:entity_98_sentinelle",
+      "numeric_id": 98,
+      "name": "Sentinelle de Savane #98",
+      "type": "passive",
+      "max_health": 26,
+      "speed": 3.0,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_98_sentinelle"
+    },
+    {
+      "id": "voxelprime:entity_99_esprit",
+      "numeric_id": 99,
+      "name": "Esprit de Mesa #99",
+      "type": "hostile",
+      "max_health": 27,
+      "speed": 3.15,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_99_esprit"
+    },
+    {
+      "id": "voxelprime:entity_100_chasseur",
+      "numeric_id": 100,
+      "name": "Chasseur de Forêt #100",
+      "type": "neutral",
+      "max_health": 28,
+      "speed": 3.3,
+      "hitbox": {
+        "width": 0.75,
+        "height": 1.8
+      },
+      "model": "voxelprime:entity_100_chasseur"
+    }
+  ]
+}

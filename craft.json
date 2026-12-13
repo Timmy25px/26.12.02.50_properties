@@ -1,0 +1,602 @@
+{
+  "version": "26.12.02.50",
+  "count": 60,
+  "recipes": [
+    {
+      "id": "craft:oak_planks",
+      "result": "voxelprime:oak_planks",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:oak_log"
+      ]
+    },
+    {
+      "id": "craft:birch_planks",
+      "result": "voxelprime:oak_planks",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:birch_log"
+      ]
+    },
+    {
+      "id": "craft:spruce_planks",
+      "result": "voxelprime:oak_planks",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:spruce_log"
+      ]
+    },
+    {
+      "id": "craft:sticks",
+      "result": "voxelprime:stick",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks"
+      ]
+    },
+    {
+      "id": "craft:crafting_table",
+      "result": "voxelprime:crafting_table",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks"
+      ]
+    },
+    {
+      "id": "craft:torch",
+      "result": "voxelprime:torch",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:coal",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:soul_torch",
+      "result": "voxelprime:soul_torch",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:soul_sand",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:sandstone",
+      "result": "voxelprime:sandstone",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:sand",
+        "voxelprime:sand",
+        "voxelprime:sand",
+        "voxelprime:sand"
+      ]
+    },
+    {
+      "id": "craft:bricks",
+      "result": "voxelprime:bricks",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:clay",
+        "voxelprime:clay",
+        "voxelprime:clay",
+        "voxelprime:clay"
+      ]
+    },
+    {
+      "id": "craft:tnt",
+      "result": "voxelprime:tnt",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:gunpowder",
+        "voxelprime:sand",
+        "voxelprime:gunpowder",
+        "voxelprime:sand"
+      ]
+    },
+    {
+      "id": "craft:golden_apple",
+      "result": "voxelprime:golden_apple",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:apple",
+        "voxelprime:gold_ingot"
+      ]
+    },
+    {
+      "id": "craft:enchanted_golden_apple",
+      "result": "voxelprime:enchanted_golden_apple",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:apple",
+        "voxelprime:gold_ore",
+        "voxelprime:gold_ore",
+        "voxelprime:gold_ore"
+      ]
+    },
+    {
+      "id": "craft:bow",
+      "result": "voxelprime:bow",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:stick",
+        "voxelprime:stick",
+        "voxelprime:string",
+        "voxelprime:string"
+      ]
+    },
+    {
+      "id": "craft:arrow",
+      "result": "voxelprime:arrow",
+      "count": 4,
+      "ingredients": [
+        "voxelprime:flint",
+        "voxelprime:stick",
+        "voxelprime:feather"
+      ]
+    },
+    {
+      "id": "craft:shield",
+      "result": "voxelprime:shield",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:iron_ingot",
+        "voxelprime:oak_planks"
+      ]
+    },
+    {
+      "id": "craft:teleport_staff",
+      "result": "voxelprime:teleport_staff",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:ender_pearl",
+        "voxelprime:blaze_rod",
+        "voxelprime:ethereal_crystal"
+      ]
+    },
+    {
+      "id": "craft:wooden_pickaxe",
+      "result": "voxelprime:wooden_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:wooden_axe",
+      "result": "voxelprime:wooden_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:wooden_shovel",
+      "result": "voxelprime:wooden_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:wooden_hoe",
+      "result": "voxelprime:wooden_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:wooden_sword",
+      "result": "voxelprime:wooden_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:oak_planks",
+        "voxelprime:oak_planks",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:stone_pickaxe",
+      "result": "voxelprime:stone_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:cobblestone",
+        "voxelprime:cobblestone",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:stone_axe",
+      "result": "voxelprime:stone_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:cobblestone",
+        "voxelprime:cobblestone",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:stone_shovel",
+      "result": "voxelprime:stone_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:cobblestone",
+        "voxelprime:cobblestone",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:stone_hoe",
+      "result": "voxelprime:stone_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:cobblestone",
+        "voxelprime:cobblestone",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:stone_sword",
+      "result": "voxelprime:stone_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:cobblestone",
+        "voxelprime:cobblestone",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:iron_pickaxe",
+      "result": "voxelprime:iron_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:iron_ingot",
+        "voxelprime:iron_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:iron_axe",
+      "result": "voxelprime:iron_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:iron_ingot",
+        "voxelprime:iron_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:iron_shovel",
+      "result": "voxelprime:iron_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:iron_ingot",
+        "voxelprime:iron_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:iron_hoe",
+      "result": "voxelprime:iron_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:iron_ingot",
+        "voxelprime:iron_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:iron_sword",
+      "result": "voxelprime:iron_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:iron_ingot",
+        "voxelprime:iron_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:golden_pickaxe",
+      "result": "voxelprime:golden_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:golden_ingot",
+        "voxelprime:golden_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:golden_axe",
+      "result": "voxelprime:golden_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:golden_ingot",
+        "voxelprime:golden_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:golden_shovel",
+      "result": "voxelprime:golden_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:golden_ingot",
+        "voxelprime:golden_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:golden_hoe",
+      "result": "voxelprime:golden_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:golden_ingot",
+        "voxelprime:golden_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:golden_sword",
+      "result": "voxelprime:golden_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:golden_ingot",
+        "voxelprime:golden_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:diamond_pickaxe",
+      "result": "voxelprime:diamond_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:diamond",
+        "voxelprime:diamond",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:diamond_axe",
+      "result": "voxelprime:diamond_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:diamond",
+        "voxelprime:diamond",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:diamond_shovel",
+      "result": "voxelprime:diamond_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:diamond",
+        "voxelprime:diamond",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:diamond_hoe",
+      "result": "voxelprime:diamond_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:diamond",
+        "voxelprime:diamond",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:diamond_sword",
+      "result": "voxelprime:diamond_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:diamond",
+        "voxelprime:diamond",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:netherite_pickaxe",
+      "result": "voxelprime:netherite_pickaxe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:netherite_ingot",
+        "voxelprime:netherite_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:netherite_axe",
+      "result": "voxelprime:netherite_axe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:netherite_ingot",
+        "voxelprime:netherite_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:netherite_shovel",
+      "result": "voxelprime:netherite_shovel",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:netherite_ingot",
+        "voxelprime:netherite_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:netherite_hoe",
+      "result": "voxelprime:netherite_hoe",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:netherite_ingot",
+        "voxelprime:netherite_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:netherite_sword",
+      "result": "voxelprime:netherite_sword",
+      "count": 1,
+      "ingredients": [
+        "voxelprime:netherite_ingot",
+        "voxelprime:netherite_ingot",
+        "voxelprime:stick"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_47",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_48",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_49",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_50",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_51",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_52",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_53",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_54",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_55",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_56",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_57",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_58",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_59",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    },
+    {
+      "id": "craft:extra_recipe_60",
+      "result": "voxelprime:bread",
+      "count": 2,
+      "ingredients": [
+        "voxelprime:carrot",
+        "voxelprime:carrot",
+        "voxelprime:carrot"
+      ]
+    }
+  ]
+}

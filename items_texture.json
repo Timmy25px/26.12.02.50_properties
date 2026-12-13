@@ -1,0 +1,464 @@
+{
+  "version": "26.12.02.50",
+  "pixel_size": 16,
+  "items": {
+    "voxelprime:stick": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:coal": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:charcoal": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:raw_iron": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_ingot": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:raw_gold": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23ffd166%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23c98a1e%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:gold_ingot": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23ffd166%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23c98a1e%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%235ce1e6%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232589bd%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:emerald": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:quartz": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:flint": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:leather": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:feather": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:string": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:bone": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:gunpowder": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:slime_ball": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:ender_pearl": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:blaze_rod": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:nether_star": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_apple": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:enchanted_golden_apple": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:apple": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:bread": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:cooked_porkchop": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:raw_porkchop": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:cooked_beef": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:raw_beef": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:cooked_chicken": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:raw_chicken": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:baked_potato": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:carrot": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:melon_slice": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:sweet_berries": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:honey_bottle": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e0533c%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239e2a1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:teleport_staff": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:compass": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:clock": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:bucket": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:water_bucket": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:lava_bucket": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:torch": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:soul_torch": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:bow": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:arrow": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:shield": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:wooden_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:wooden_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:wooden_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:wooden_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:wooden_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:stone_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:stone_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:stone_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:stone_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:stone_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:iron_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:golden_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:diamond_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:netherite_pickaxe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:netherite_axe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:netherite_shovel": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:netherite_hoe": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23b8c4cc%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%235a6570%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:netherite_sword": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%236ee7f0%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%232b8a99%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_77": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_78": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_79": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_80": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_81": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_82": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_83": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_84": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_85": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_86": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_87": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_88": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_89": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    },
+    "voxelprime:relic_90": {
+      "pixel_art": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23c8a97e%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%238c6d46%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23ffffff%27/%3E%3C/svg%3E",
+      "grid_size": 16,
+      "rendering": "pixelated"
+    }
+  },
+  "hud_bars": {
+    "health_full": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e02424%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%239b1c1c%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23fca5a5%27/%3E%3C/svg%3E",
+    "health_half": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23e02424%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23374151%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23fca5a5%27/%3E%3C/svg%3E",
+    "health_empty": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23262626%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23171717%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23404040%27/%3E%3C/svg%3E",
+    "hunger_full": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23d97706%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%2392400e%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23fcd34d%27/%3E%3C/svg%3E",
+    "hunger_half": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23d97706%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23374151%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23fcd34d%27/%3E%3C/svg%3E",
+    "hunger_empty": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%20viewBox%3D%270%200%2016%2016%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27none%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%2710%27%20height%3D%2712%27%20fill%3D%27%23262626%27/%3E%3Crect%20x%3D%275%27%20y%3D%274%27%20width%3D%276%27%20height%3D%278%27%20fill%3D%27%23171717%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%272%27%20height%3D%272%27%20fill%3D%27%23404040%27/%3E%3C/svg%3E"
+  }
+}
