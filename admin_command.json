@@ -1,0 +1,1428 @@
+{
+  "version": "26.12.02.50",
+  "game": "VoxelPrime 26.12.02.50 WEB GL",
+  "properties_source": "https://timmy25px.github.io/26.12.02.50_properties/",
+  "summon_config": {
+    "source_file": "https://timmy25px.github.io/26.12.02.50_properties/entities.json",
+    "count_entities_from_remote": true,
+    "remote_fetch_succeeded": false,
+    "fetched_entities_count": "dynamic_at_runtime",
+    "fallback_entities": [
+      "cochon",
+      "mouton",
+      "vache",
+      "poulet",
+      "zombie",
+      "squelette",
+      "creeper",
+      "araignee",
+      "golem",
+      "slime",
+      "ethere"
+    ]
+  },
+  "total_commands": 200,
+  "commands": [
+    {
+      "command": "/reloadprops",
+      "name": "reloadprops",
+      "description": "Recharge les fichiers JSON, JS, CSS, JSP ect... depuis GitHub 26.12.02.50",
+      "usage": "/reloadprops",
+      "permission": "admin"
+    },
+    {
+      "command": "/summon",
+      "name": "summon",
+      "description": "Invoque une entité définie dans entities.json (26.12.02.50_properties)",
+      "usage": "/summon <entity_id> [x] [y] [z] [count]",
+      "permission": "admin",
+      "source": "https://timmy25px.github.io/26.12.02.50_properties/entities.json"
+    },
+    {
+      "command": "/gamemode",
+      "name": "gamemode",
+      "description": "Change le mode de jeu du joueur",
+      "usage": "/gamemode <survival|creative|adventure|spectator> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/tp",
+      "name": "tp",
+      "description": "Téléporte vers des coordonnées ou un joueur",
+      "usage": "/tp <x> <y> <z> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/time",
+      "name": "time",
+      "description": "Gère l'heure ou le cycle jour/nuit du monde",
+      "usage": "/time <set|add|query> <valeur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/weather",
+      "name": "weather",
+      "description": "Modifie la météo actuelle du monde",
+      "usage": "/weather <clear|rain|thunder|storm> [durée]",
+      "permission": "admin"
+    },
+    {
+      "command": "/give",
+      "name": "give",
+      "description": "Donne un bloc ou un item à un joueur",
+      "usage": "/give <joueur> <item_id> [quantité]",
+      "permission": "admin"
+    },
+    {
+      "command": "/clear",
+      "name": "clear",
+      "description": "Vide l'inventaire ou retire un item spécifique",
+      "usage": "/clear [joueur] [item_id] [quantité]",
+      "permission": "admin"
+    },
+    {
+      "command": "/kill",
+      "name": "kill",
+      "description": "Élimine une entité ou un joueur",
+      "usage": "/kill <cible>",
+      "permission": "admin"
+    },
+    {
+      "command": "/heal",
+      "name": "heal",
+      "description": "Restaure la santé d'un joueur",
+      "usage": "/heal [joueur] [montant]",
+      "permission": "admin"
+    },
+    {
+      "command": "/feed",
+      "name": "feed",
+      "description": "Restaure la barre de faim d'un joueur",
+      "usage": "/feed [joueur] [montant]",
+      "permission": "admin"
+    },
+    {
+      "command": "/effect",
+      "name": "effect",
+      "description": "Applique ou retire un effet de statut",
+      "usage": "/effect <give|clear> <joueur> [effet] [durée] [niveau]",
+      "permission": "admin"
+    },
+    {
+      "command": "/xp",
+      "name": "xp",
+      "description": "Ajoute, définit ou retire de l'expérience",
+      "usage": "/xp <add|set|query> <joueur> <montant>",
+      "permission": "admin"
+    },
+    {
+      "command": "/setblock",
+      "name": "setblock",
+      "description": "Place un bloc aux coordonnées indiquées",
+      "usage": "/setblock <x> <y> <z> <block_id> [remplacer]",
+      "permission": "admin"
+    },
+    {
+      "command": "/fill",
+      "name": "fill",
+      "description": "Remplit une zone cubique avec un bloc",
+      "usage": "/fill <x1> <y1> <z1> <x2> <y2> <z2> <block_id>",
+      "permission": "admin"
+    },
+    {
+      "command": "/clone",
+      "name": "clone",
+      "description": "Clone une zone de blocs vers une autre position",
+      "usage": "/clone <x1> <y1> <z1> <x2> <y2> <z2> <tx> <ty> <tz>",
+      "permission": "admin"
+    },
+    {
+      "command": "/seed",
+      "name": "seed",
+      "description": "Affiche la graine du monde actuel",
+      "usage": "/seed",
+      "permission": "admin"
+    },
+    {
+      "command": "/biome",
+      "name": "biome",
+      "description": "Affiche ou localise un biome",
+      "usage": "/biome [nom_biome]",
+      "permission": "admin"
+    },
+    {
+      "command": "/locate",
+      "name": "locate",
+      "description": "Localise une structure, un biome ou une entité",
+      "usage": "/locate <structure|biome|entity> <nom>",
+      "permission": "admin"
+    },
+    {
+      "command": "/worldborder",
+      "name": "worldborder",
+      "description": "Configure ou affiche les limites du monde",
+      "usage": "/worldborder <set|center|add|get> [args]",
+      "permission": "admin"
+    },
+    {
+      "command": "/difficulty",
+      "name": "difficulty",
+      "description": "Définit la difficulté du monde",
+      "usage": "/difficulty <peaceful|easy|normal|hard>",
+      "permission": "admin"
+    },
+    {
+      "command": "/gamerule",
+      "name": "gamerule",
+      "description": "Modifie ou consulte une règle du jeu",
+      "usage": "/gamerule <règle> [valeur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/save",
+      "name": "save",
+      "description": "Sauvegarde manuellement l'état du monde",
+      "usage": "/save <all|on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/stop",
+      "name": "stop",
+      "description": "Arrête proprement le serveur ou la session",
+      "usage": "/stop [raison]",
+      "permission": "admin"
+    },
+    {
+      "command": "/kick",
+      "name": "kick",
+      "description": "Expulse un joueur de la session",
+      "usage": "/kick <joueur> [raison]",
+      "permission": "admin"
+    },
+    {
+      "command": "/ban",
+      "name": "ban",
+      "description": "Bannit un joueur ou une adresse",
+      "usage": "/ban <joueur> [raison]",
+      "permission": "admin"
+    },
+    {
+      "command": "/pardon",
+      "name": "pardon",
+      "description": "Révoque le bannissement d'un joueur",
+      "usage": "/pardon <joueur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/op",
+      "name": "op",
+      "description": "Accorde les droits administrateur à un joueur",
+      "usage": "/op <joueur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/deop",
+      "name": "deop",
+      "description": "Révoque les droits administrateur d'un joueur",
+      "usage": "/deop <joueur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/whitelist",
+      "name": "whitelist",
+      "description": "Gère la liste blanche des joueurs",
+      "usage": "/whitelist <add|remove|list|on|off> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/say",
+      "name": "say",
+      "description": "Diffuse un message global aux joueurs",
+      "usage": "/say <message>",
+      "permission": "admin"
+    },
+    {
+      "command": "/tell",
+      "name": "tell",
+      "description": "Envoie un message privé à un joueur",
+      "usage": "/tell <joueur> <message>",
+      "permission": "admin"
+    },
+    {
+      "command": "/me",
+      "name": "me",
+      "description": "Affiche une action en cours dans le chat",
+      "usage": "/me <action>",
+      "permission": "admin"
+    },
+    {
+      "command": "/title",
+      "name": "title",
+      "description": "Affiche un titre à l'écran d'un joueur",
+      "usage": "/title <joueur> <title|subtitle|clear> <texte>",
+      "permission": "admin"
+    },
+    {
+      "command": "/bossbar",
+      "name": "bossbar",
+      "description": "Crée ou modifie une barre de boss",
+      "usage": "/bossbar <add|remove|set|get> <id> [args]",
+      "permission": "admin"
+    },
+    {
+      "command": "/scoreboard",
+      "name": "scoreboard",
+      "description": "Gère les tableaux de scores et objectifs",
+      "usage": "/scoreboard <objectives|players> [args]",
+      "permission": "admin"
+    },
+    {
+      "command": "/team",
+      "name": "team",
+      "description": "Gère les équipes de joueurs",
+      "usage": "/team <add|remove|join|leave|list> [args]",
+      "permission": "admin"
+    },
+    {
+      "command": "/tag",
+      "name": "tag",
+      "description": "Ajoute ou retire des tags sur des entités",
+      "usage": "/tag <joueur> <add|remove|list> [tag]",
+      "permission": "admin"
+    },
+    {
+      "command": "/execute",
+      "name": "execute",
+      "description": "Exécute une commande sous conditions ou contexte",
+      "usage": "/execute <as|at|if|unless|run> ...",
+      "permission": "admin"
+    },
+    {
+      "command": "/function",
+      "name": "function",
+      "description": "Exécute un script de commandes nommé",
+      "usage": "/function <namespace:fonction>",
+      "permission": "admin"
+    },
+    {
+      "command": "/schedule",
+      "name": "schedule",
+      "description": "Planifie l'exécution différée d'une commande",
+      "usage": "/schedule <function|clear> <nom> <durée>",
+      "permission": "admin"
+    },
+    {
+      "command": "/datapack",
+      "name": "datapack",
+      "description": "Active, désactive ou liste les packs de données",
+      "usage": "/datapack <enable|disable|list> [nom]",
+      "permission": "admin"
+    },
+    {
+      "command": "/resourcepack",
+      "name": "resourcepack",
+      "description": "Force ou gère un pack de ressources",
+      "usage": "/resourcepack <apply|list|clear> [nom]",
+      "permission": "admin"
+    },
+    {
+      "command": "/modloader",
+      "name": "modloader",
+      "description": "Recharge ou inspecte les mods HTML actifs",
+      "usage": "/modloader <reload|list|enable|disable> [mod_id]",
+      "permission": "admin"
+    },
+    {
+      "command": "/chunkinfo",
+      "name": "chunkinfo",
+      "description": "Affiche les informations techniques du chunk courant",
+      "usage": "/chunkinfo [cx] [cz]",
+      "permission": "admin"
+    },
+    {
+      "command": "/chunkreload",
+      "name": "chunkreload",
+      "description": "Force la régénération ou le rechargement d'un chunk",
+      "usage": "/chunkreload [cx] [cz]",
+      "permission": "admin"
+    },
+    {
+      "command": "/entitylist",
+      "name": "entitylist",
+      "description": "Liste les entités actives dans le rayon donné",
+      "usage": "/entitylist [rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/entityclear",
+      "name": "entityclear",
+      "description": "Supprime les entités selon un type ou un rayon",
+      "usage": "/entityclear <type|all> [rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobcap",
+      "name": "mobcap",
+      "description": "Affiche ou ajuste la limite d'apparition des créatures",
+      "usage": "/mobcap [set|get] [valeur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/spawnpoint",
+      "name": "spawnpoint",
+      "description": "Définit le point de réapparition d'un joueur",
+      "usage": "/spawnpoint [joueur] [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/setworldspawn",
+      "name": "setworldspawn",
+      "description": "Définit le point d'apparition global du monde",
+      "usage": "/setworldspawn [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/fly",
+      "name": "fly",
+      "description": "Active ou désactive le vol pour le joueur",
+      "usage": "/fly [on|off] [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/god",
+      "name": "god",
+      "description": "Active ou désactive l'invulnérabilité",
+      "usage": "/god [on|off] [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/vanish",
+      "name": "vanish",
+      "description": "Rend le joueur invisible aux autres entités",
+      "usage": "/vanish [on|off] [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/speed",
+      "name": "speed",
+      "description": "Modifie la vitesse de déplacement ou de vol",
+      "usage": "/speed <walk|fly> <multiplicateur> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/jumpboost",
+      "name": "jumpboost",
+      "description": "Modifie la hauteur de saut du joueur",
+      "usage": "/jumpboost <niveau> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/reach",
+      "name": "reach",
+      "description": "Modifie la portée d'interaction avec les blocs",
+      "usage": "/reach <distance> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/noclip",
+      "name": "noclip",
+      "description": "Active ou désactive la traversée des blocs",
+      "usage": "/noclip [on|off] [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/freeze",
+      "name": "freeze",
+      "description": "Fige ou libère les mouvements d'une entité ou d'un joueur",
+      "usage": "/freeze <cible> [on|off]",
+      "permission": "admin"
+    },
+    {
+      "command": "/burn",
+      "name": "burn",
+      "description": "Enflamme une entité ou un joueur",
+      "usage": "/burn <cible> [secondes]",
+      "permission": "admin"
+    },
+    {
+      "command": "/extinguish",
+      "name": "extinguish",
+      "description": "Éteint le feu autour d'un joueur ou d'une zone",
+      "usage": "/extinguish [joueur|rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/lightning",
+      "name": "lightning",
+      "description": "Fait tomber la foudre à une position donnée",
+      "usage": "/lightning [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/explosion",
+      "name": "explosion",
+      "description": "Déclenche une explosion contrôlée",
+      "usage": "/explosion <puissance> [x] [y] [z] [dégâts_blocs]",
+      "permission": "admin"
+    },
+    {
+      "command": "/tntfuse",
+      "name": "tntfuse",
+      "description": "Configure le délai d'explosion de la TNT",
+      "usage": "/tntfuse <secondes>",
+      "permission": "admin"
+    },
+    {
+      "command": "/liquidflow",
+      "name": "liquidflow",
+      "description": "Active ou désactive la propagation des liquides",
+      "usage": "/liquidflow <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/tickrate",
+      "name": "tickrate",
+      "description": "Ajuste la vitesse de simulation des ticks",
+      "usage": "/tickrate <set|reset|status> [tps]",
+      "permission": "admin"
+    },
+    {
+      "command": "/profiler",
+      "name": "profiler",
+      "description": "Affiche les statistiques de performance WebGL et CPU",
+      "usage": "/profiler <start|stop|report>",
+      "permission": "admin"
+    },
+    {
+      "command": "/fpsboost",
+      "name": "fpsboost",
+      "description": "Optimise les paramètres visuels pour gagner des FPS",
+      "usage": "/fpsboost <auto|low|medium|high>",
+      "permission": "admin"
+    },
+    {
+      "command": "/fogdist",
+      "name": "fogdist",
+      "description": "Ajuste la distance du brouillard atmosphérique",
+      "usage": "/fogdist <near> <far>",
+      "permission": "admin"
+    },
+    {
+      "command": "/skycolor",
+      "name": "skycolor",
+      "description": "Personnalise la teinte du ciel",
+      "usage": "/skycolor <hex|reset>",
+      "permission": "admin"
+    },
+    {
+      "command": "/sunangle",
+      "name": "sunangle",
+      "description": "Positionne l'angle du soleil dans le ciel",
+      "usage": "/sunangle <degrés>",
+      "permission": "admin"
+    },
+    {
+      "command": "/moonphase",
+      "name": "moonphase",
+      "description": "Définit ou affiche la phase lunaire",
+      "usage": "/moonphase <0-7|query>",
+      "permission": "admin"
+    },
+    {
+      "command": "/structuregen",
+      "name": "structuregen",
+      "description": "Génère une structure à l'emplacement actuel",
+      "usage": "/structuregen <nom> [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/tree",
+      "name": "tree",
+      "description": "Fait pousser un arbre d'une essence donnée",
+      "usage": "/tree <oak|birch|spruce|ethereal> [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/cave",
+      "name": "cave",
+      "description": "Génère une poche de caverne ou de minerai",
+      "usage": "/cave <normal|ore|lava> [rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/ocean",
+      "name": "ocean",
+      "description": "Téléporte vers l'océan le plus proche",
+      "usage": "/ocean [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/montagne",
+      "name": "montagne",
+      "description": "Téléporte vers un sommet montagneux proche",
+      "usage": "/montagne [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/grotte",
+      "name": "grotte",
+      "description": "Téléporte vers une grotte souterraine proche",
+      "usage": "/grotte [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/structure",
+      "name": "structure",
+      "description": "Téléporte vers la structure la plus proche",
+      "usage": "/structure [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/surface",
+      "name": "surface",
+      "description": "Téléporte le joueur à la surface au-dessus de sa position",
+      "usage": "/surface [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/bottom",
+      "name": "bottom",
+      "description": "Téléporte le joueur vers la couche inférieure",
+      "usage": "/bottom [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/top",
+      "name": "top",
+      "description": "Téléporte le joueur au bloc le plus haut à sa position XY",
+      "usage": "/top [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/undo",
+      "name": "undo",
+      "description": "Annule la dernière modification de zone admin",
+      "usage": "/undo [étapes]",
+      "permission": "admin"
+    },
+    {
+      "command": "/redo",
+      "name": "redo",
+      "description": "Rétablit une modification admin annulée",
+      "usage": "/redo [étapes]",
+      "permission": "admin"
+    },
+    {
+      "command": "/wand",
+      "name": "wand",
+      "description": "Donne l'outil de sélection de zone admin",
+      "usage": "/wand",
+      "permission": "admin"
+    },
+    {
+      "command": "/pos1",
+      "name": "pos1",
+      "description": "Définit le premier point de sélection de zone",
+      "usage": "/pos1 [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/pos2",
+      "name": "pos2",
+      "description": "Définit le second point de sélection de zone",
+      "usage": "/pos2 [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/set",
+      "name": "set",
+      "description": "Remplit la sélection courante avec un bloc",
+      "usage": "/set <block_id>",
+      "permission": "admin"
+    },
+    {
+      "command": "/replace",
+      "name": "replace",
+      "description": "Remplace un type de bloc par un autre dans la zone",
+      "usage": "/replace <ancien_bloc> <nouveau_bloc>",
+      "permission": "admin"
+    },
+    {
+      "command": "/walls",
+      "name": "walls",
+      "description": "Construit les murs de la sélection courante",
+      "usage": "/walls <block_id>",
+      "permission": "admin"
+    },
+    {
+      "command": "/hollow",
+      "name": "hollow",
+      "description": "Creuse l'intérieur de la sélection courante",
+      "usage": "/hollow [block_id]",
+      "permission": "admin"
+    },
+    {
+      "command": "/sphere",
+      "name": "sphere",
+      "description": "Génère une sphère de blocs autour de la position",
+      "usage": "/sphere <block_id> <rayon> [creux]",
+      "permission": "admin"
+    },
+    {
+      "command": "/cylinder",
+      "name": "cylinder",
+      "description": "Génère un cylindre de blocs",
+      "usage": "/cylinder <block_id> <rayon> <hauteur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/pyramid",
+      "name": "pyramid",
+      "description": "Génère une pyramide de blocs",
+      "usage": "/pyramid <block_id> <taille>",
+      "permission": "admin"
+    },
+    {
+      "command": "/schematic",
+      "name": "schematic",
+      "description": "Charge, sauvegarde ou colle un schéma de construction",
+      "usage": "/schematic <save|load|paste> <nom>",
+      "permission": "admin"
+    },
+    {
+      "command": "/iteminfo",
+      "name": "iteminfo",
+      "description": "Affiche les propriétés techniques de l'item en main",
+      "usage": "/iteminfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/blockinfo",
+      "name": "blockinfo",
+      "description": "Affiche les propriétés du bloc ciblé",
+      "usage": "/blockinfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/entityinfo",
+      "name": "entityinfo",
+      "description": "Inspecte les données de l'entité ciblée",
+      "usage": "/entityinfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/enchant",
+      "name": "enchant",
+      "description": "Applique un enchantement à l'objet tenu",
+      "usage": "/enchant <enchantement> [niveau]",
+      "permission": "admin"
+    },
+    {
+      "command": "/repair",
+      "name": "repair",
+      "description": "Répare l'objet tenu en main",
+      "usage": "/repair [all]",
+      "permission": "admin"
+    },
+    {
+      "command": "/rename",
+      "name": "rename",
+      "description": "Renomme l'objet actuellement tenu",
+      "usage": "/rename <nouveau_nom>",
+      "permission": "admin"
+    },
+    {
+      "command": "/lore",
+      "name": "lore",
+      "description": "Ajoute ou modifie la description d'un item",
+      "usage": "/lore <add|clear> <texte>",
+      "permission": "admin"
+    },
+    {
+      "command": "/craftlist",
+      "name": "craftlist",
+      "description": "Affiche les recettes chargées depuis crafts.json",
+      "usage": "/craftlist [filtre]",
+      "permission": "admin"
+    },
+    {
+      "command": "/reloadcrafts",
+      "name": "reloadcrafts",
+      "description": "Recharge uniquement crafts.json depuis GitHub",
+      "usage": "/reloadcrafts",
+      "permission": "admin"
+    },
+    {
+      "command": "/reloadblocks",
+      "name": "reloadblocks",
+      "description": "Recharge uniquement Blocks.json depuis GitHub",
+      "usage": "/reloadblocks",
+      "permission": "admin"
+    },
+    {
+      "command": "/reloaditems",
+      "name": "reloaditems",
+      "description": "Recharge uniquement items.json et items_texture.json",
+      "usage": "/reloaditems",
+      "permission": "admin"
+    },
+    {
+      "command": "/reloadentities",
+      "name": "reloadentities",
+      "description": "Recharge uniquement entities.json et entities_models.json",
+      "usage": "/reloadentities",
+      "permission": "admin"
+    },
+    {
+      "command": "/reloadgen",
+      "name": "reloadgen",
+      "description": "Recharge uniquement generation_map.jsp depuis GitHub",
+      "usage": "/reloadgen",
+      "permission": "admin"
+    },
+    {
+      "command": "/propsstatus",
+      "name": "propsstatus",
+      "description": "Affiche l'état de synchronisation des fichiers distants",
+      "usage": "/propsstatus",
+      "permission": "admin"
+    },
+    {
+      "command": "/setprop",
+      "name": "setprop",
+      "description": "Modifie une propriété distante en mémoire pour test",
+      "usage": "/setprop <fichier> <clé> <valeur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/dumpprops",
+      "name": "dumpprops",
+      "description": "Exporte un résumé des propriétés chargées dans le chat",
+      "usage": "/dumpprops [catégorie]",
+      "permission": "admin"
+    },
+    {
+      "command": "/seedlist",
+      "name": "seedlist",
+      "description": "Liste les graines disponibles dans generation_map.jsp",
+      "usage": "/seedlist",
+      "permission": "admin"
+    },
+    {
+      "command": "/debuggen",
+      "name": "debuggen",
+      "description": "Active ou désactive les indicateurs de debug de génération",
+      "usage": "/debuggen <on|off|toggle>",
+      "permission": "admin"
+    },
+    {
+      "command": "/biomegrid",
+      "name": "biomegrid",
+      "description": "Affiche une carte textuelle des biomes alentours",
+      "usage": "/biomegrid [rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/heightmap",
+      "name": "heightmap",
+      "description": "Affiche l'altitude du terrain à la position courante",
+      "usage": "/heightmap [x] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/lightlevel",
+      "name": "lightlevel",
+      "description": "Affiche le niveau de lumière au bloc courant",
+      "usage": "/lightlevel [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/aostats",
+      "name": "aostats",
+      "description": "Affiche les statistiques d'Ambient Occlusion par chunk",
+      "usage": "/aostats",
+      "permission": "admin"
+    },
+    {
+      "command": "/meshrebuild",
+      "name": "meshrebuild",
+      "description": "Force la reconstruction des maillages WebGL visibles",
+      "usage": "/meshrebuild",
+      "permission": "admin"
+    },
+    {
+      "command": "/clearcache",
+      "name": "clearcache",
+      "description": "Vide le cache mémoire local des chunks et propriétés",
+      "usage": "/clearcache",
+      "permission": "admin"
+    },
+    {
+      "command": "/storageinfo",
+      "name": "storageinfo",
+      "description": "Affiche l'espace utilisé dans localStorage",
+      "usage": "/storageinfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/backupworld",
+      "name": "backupworld",
+      "description": "Crée une copie de sauvegarde du monde actuel",
+      "usage": "/backupworld [nom]",
+      "permission": "admin"
+    },
+    {
+      "command": "/restoreworld",
+      "name": "restoreworld",
+      "description": "Restaure une sauvegarde de monde existante",
+      "usage": "/restoreworld <id_sauvegarde>",
+      "permission": "admin"
+    },
+    {
+      "command": "/worldlist",
+      "name": "worldlist",
+      "description": "Liste tous les mondes sauvegardés",
+      "usage": "/worldlist",
+      "permission": "admin"
+    },
+    {
+      "command": "/worldinfo",
+      "name": "worldinfo",
+      "description": "Affiche les métadonnées du monde actif",
+      "usage": "/worldinfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/setseed",
+      "name": "setseed",
+      "description": "Définit une nouvelle graine pour les prochains chunks",
+      "usage": "/setseed <nouvelle_graine>",
+      "permission": "admin"
+    },
+    {
+      "command": "/worldtype",
+      "name": "worldtype",
+      "description": "Change le type de génération du monde",
+      "usage": "/worldtype <default|amplified|flat>",
+      "permission": "admin"
+    },
+    {
+      "command": "/allowflight",
+      "name": "allowflight",
+      "description": "Autorise ou interdit le vol en mode Survie",
+      "usage": "/allowflight <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/pvp",
+      "name": "pvp",
+      "description": "Active ou désactive les dégâts entre joueurs/entités",
+      "usage": "/pvp <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/keepinventory",
+      "name": "keepinventory",
+      "description": "Conserve l'inventaire à la mort du joueur",
+      "usage": "/keepinventory <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/doDaylightCycle",
+      "name": "doDaylightCycle",
+      "description": "Active ou fige le cycle jour/nuit",
+      "usage": "/doDaylightCycle <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/doWeatherCycle",
+      "name": "doWeatherCycle",
+      "description": "Active ou fige le cycle météorologique",
+      "usage": "/doWeatherCycle <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/doMobSpawning",
+      "name": "doMobSpawning",
+      "description": "Active ou bloque l'apparition naturelle des mobs",
+      "usage": "/doMobSpawning <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/doTileDrops",
+      "name": "doTileDrops",
+      "description": "Active ou désactive le drop des blocs cassés",
+      "usage": "/doTileDrops <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/tntExplodes",
+      "name": "tntExplodes",
+      "description": "Active ou désactive les explosions de TNT",
+      "usage": "/tntExplodes <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/randomTickSpeed",
+      "name": "randomTickSpeed",
+      "description": "Définit la vitesse des ticks aléatoires",
+      "usage": "/randomTickSpeed <valeur>",
+      "permission": "admin"
+    },
+    {
+      "command": "/viewdistance",
+      "name": "viewdistance",
+      "description": "Modifie la distance d'affichage en chunks",
+      "usage": "/viewdistance <4-14>",
+      "permission": "admin"
+    },
+    {
+      "command": "/fov",
+      "name": "fov",
+      "description": "Modifie le champ de vision de la caméra",
+      "usage": "/fov <50-110>",
+      "permission": "admin"
+    },
+    {
+      "command": "/sensitivity",
+      "name": "sensitivity",
+      "description": "Ajuste la sensibilité de la souris",
+      "usage": "/sensitivity <20-250>",
+      "permission": "admin"
+    },
+    {
+      "command": "/volume",
+      "name": "volume",
+      "description": "Ajuste le volume sonore général",
+      "usage": "/volume <0-100>",
+      "permission": "admin"
+    },
+    {
+      "command": "/mute",
+      "name": "mute",
+      "description": "Coupe ou rétablit le son du jeu",
+      "usage": "/mute [on|off]",
+      "permission": "admin"
+    },
+    {
+      "command": "/playsound",
+      "name": "playsound",
+      "description": "Joue un effet sonore synthétisé pour test",
+      "usage": "/playsound <break|place|step|hurt|explosion|pop>",
+      "permission": "admin"
+    },
+    {
+      "command": "/particle",
+      "name": "particle",
+      "description": "Émet un effet visuel à des coordonnées",
+      "usage": "/particle <nom> <x> <y> <z> [quantité]",
+      "permission": "admin"
+    },
+    {
+      "command": "/summonall",
+      "name": "summonall",
+      "description": "Invoque un exemplaire de chaque entité de entities.json",
+      "usage": "/summonall [rayon]",
+      "permission": "admin"
+    },
+    {
+      "command": "/summoncount",
+      "name": "summoncount",
+      "description": "Affiche le nombre total d'entités dans entities.json",
+      "usage": "/summoncount",
+      "permission": "admin"
+    },
+    {
+      "command": "/summonlist",
+      "name": "summonlist",
+      "description": "Liste les identifiants d'entités disponibles dans entities.json",
+      "usage": "/summonlist",
+      "permission": "admin"
+    },
+    {
+      "command": "/summonrandom",
+      "name": "summonrandom",
+      "description": "Invoque une entité aléatoire issue de entities.json",
+      "usage": "/summonrandom [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/summonhostile",
+      "name": "summonhostile",
+      "description": "Invoque une entité hostile issue de entities.json",
+      "usage": "/summonhostile [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/summonfriendly",
+      "name": "summonfriendly",
+      "description": "Invoque une entité pacifique issue de entities.json",
+      "usage": "/summonfriendly [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobhp",
+      "name": "mobhp",
+      "description": "Modifie ou affiche les points de vie d'une entité",
+      "usage": "/mobhp <set|get> <cible> [hp]",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobspeed",
+      "name": "mobspeed",
+      "description": "Modifie la vitesse de déplacement des entités",
+      "usage": "/mobspeed <multiplicateur> [type]",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobscale",
+      "name": "mobscale",
+      "description": "Modifie l'échelle visuelle des entités",
+      "usage": "/mobscale <facteur> [type]",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobai",
+      "name": "mobai",
+      "description": "Active ou suspend l'IA des entités",
+      "usage": "/mobai <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/mobtp",
+      "name": "mobtp",
+      "description": "Téléporte toutes les entités d'un type vers le joueur",
+      "usage": "/mobtp <type> [x] [y] [z]",
+      "permission": "admin"
+    },
+    {
+      "command": "/playerpos",
+      "name": "playerpos",
+      "description": "Affiche la position exacte et l'orientation du joueur",
+      "usage": "/playerpos [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/lookat",
+      "name": "lookat",
+      "description": "Oriente la caméra du joueur vers des coordonnées",
+      "usage": "/lookat <x> <y> <z>",
+      "permission": "admin"
+    },
+    {
+      "command": "/pitch",
+      "name": "pitch",
+      "description": "Définit l'inclinaison verticale de la caméra",
+      "usage": "/pitch <angle_deg>",
+      "permission": "admin"
+    },
+    {
+      "command": "/yaw",
+      "name": "yaw",
+      "description": "Définit la rotation horizontale de la caméra",
+      "usage": "/yaw <angle_deg>",
+      "permission": "admin"
+    },
+    {
+      "command": "/hunger",
+      "name": "hunger",
+      "description": "Définit le niveau de faim du joueur",
+      "usage": "/hunger <0-20> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/saturation",
+      "name": "saturation",
+      "description": "Définit le niveau de saturation nutritionnelle",
+      "usage": "/saturation <0-20> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/maxhealth",
+      "name": "maxhealth",
+      "description": "Modifie la santé maximale du joueur",
+      "usage": "/maxhealth <points> [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/score",
+      "name": "score",
+      "description": "Affiche ou modifie le score du joueur",
+      "usage": "/score <add|set|get> [joueur] [valeur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/hotbarslot",
+      "name": "hotbarslot",
+      "description": "Sélectionne un emplacement de la hotbar (1 à 9)",
+      "usage": "/hotbarslot <1-9>",
+      "permission": "admin"
+    },
+    {
+      "command": "/sethotbar",
+      "name": "sethotbar",
+      "description": "Place un item précis dans un slot de la hotbar",
+      "usage": "/sethotbar <1-9> <item_id> [quantité]",
+      "permission": "admin"
+    },
+    {
+      "command": "/invopen",
+      "name": "invopen",
+      "description": "Ouvre ou ferme l'interface d'inventaire",
+      "usage": "/invopen <true|false>",
+      "permission": "admin"
+    },
+    {
+      "command": "/chatclear",
+      "name": "chatclear",
+      "description": "Efface l'historique des messages du chat",
+      "usage": "/chatclear",
+      "permission": "admin"
+    },
+    {
+      "command": "/broadcast",
+      "name": "broadcast",
+      "description": "Diffuse une annonce admin mise en évidence",
+      "usage": "/broadcast <message>",
+      "permission": "admin"
+    },
+    {
+      "command": "/announce",
+      "name": "announce",
+      "description": "Envoie une notification système à tous les joueurs",
+      "usage": "/announce <texte>",
+      "permission": "admin"
+    },
+    {
+      "command": "/motd",
+      "name": "motd",
+      "description": "Affiche ou modifie le message du jour du monde",
+      "usage": "/motd [nouveau_motd]",
+      "permission": "admin"
+    },
+    {
+      "command": "/version",
+      "name": "version",
+      "description": "Affiche la version exacte du client WebGL",
+      "usage": "/version",
+      "permission": "admin"
+    },
+    {
+      "command": "/controls",
+      "name": "controls",
+      "description": "Affiche l'aide rapide des touches du jeu",
+      "usage": "/controls",
+      "permission": "admin"
+    },
+    {
+      "command": "/keybind",
+      "name": "keybind",
+      "description": "Inspecte ou réassigne un raccourci clavier",
+      "usage": "/keybind <action> [touche]",
+      "permission": "admin"
+    },
+    {
+      "command": "/pause",
+      "name": "pause",
+      "description": "Met le jeu en pause ou reprend la partie",
+      "usage": "/pause [on|off]",
+      "permission": "admin"
+    },
+    {
+      "command": "/respawn",
+      "name": "respawn",
+      "description": "Force la réapparition du joueur au point de spawn",
+      "usage": "/respawn [joueur]",
+      "permission": "admin"
+    },
+    {
+      "command": "/spectate",
+      "name": "spectate",
+      "description": "Bascule rapidement en mode spectateur",
+      "usage": "/spectate [on|off]",
+      "permission": "admin"
+    },
+    {
+      "command": "/creative",
+      "name": "creative",
+      "description": "Bascule rapidement en mode créatif",
+      "usage": "/creative",
+      "permission": "admin"
+    },
+    {
+      "command": "/survival",
+      "name": "survival",
+      "description": "Bascule rapidement en mode survie",
+      "usage": "/survival",
+      "permission": "admin"
+    },
+    {
+      "command": "/adventure",
+      "name": "adventure",
+      "description": "Bascule rapidement en mode aventure",
+      "usage": "/adventure",
+      "permission": "admin"
+    },
+    {
+      "command": "/day",
+      "name": "day",
+      "description": "Règle l'heure sur le matin (1000)",
+      "usage": "/day",
+      "permission": "admin"
+    },
+    {
+      "command": "/noon",
+      "name": "noon",
+      "description": "Règle l'heure sur midi (6000)",
+      "usage": "/noon",
+      "permission": "admin"
+    },
+    {
+      "command": "/sunset",
+      "name": "sunset",
+      "description": "Règle l'heure sur le crépuscule (12500)",
+      "usage": "/sunset",
+      "permission": "admin"
+    },
+    {
+      "command": "/night",
+      "name": "night",
+      "description": "Règle l'heure sur la nuit (15000)",
+      "usage": "/night",
+      "permission": "admin"
+    },
+    {
+      "command": "/midnight",
+      "name": "midnight",
+      "description": "Règle l'heure sur minuit (18000)",
+      "usage": "/midnight",
+      "permission": "admin"
+    },
+    {
+      "command": "/sun",
+      "name": "sun",
+      "description": "Dégage le ciel et arrête la pluie",
+      "usage": "/sun",
+      "permission": "admin"
+    },
+    {
+      "command": "/rain",
+      "name": "rain",
+      "description": "Déclenche la pluie dans le monde",
+      "usage": "/rain",
+      "permission": "admin"
+    },
+    {
+      "command": "/thunder",
+      "name": "thunder",
+      "description": "Déclenche un orage avec éclairs",
+      "usage": "/thunder",
+      "permission": "admin"
+    },
+    {
+      "command": "/coordhud",
+      "name": "coordhud",
+      "description": "Affiche ou masque les coordonnées en continu",
+      "usage": "/coordhud <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/f3toggle",
+      "name": "f3toggle",
+      "description": "Active ou masque l'écran de debug F3",
+      "usage": "/f3toggle",
+      "permission": "admin"
+    },
+    {
+      "command": "/hitbox",
+      "name": "hitbox",
+      "description": "Affiche ou masque les cadres de sélection/collision",
+      "usage": "/hitbox <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/wireframe",
+      "name": "wireframe",
+      "description": "Active ou désactive l'affichage fil de fer WebGL",
+      "usage": "/wireframe <on|off>",
+      "permission": "admin"
+    },
+    {
+      "command": "/stats",
+      "name": "stats",
+      "description": "Affiche un résumé complet des statistiques du monde",
+      "usage": "/stats",
+      "permission": "admin"
+    },
+    {
+      "command": "/ping",
+      "name": "ping",
+      "description": "Teste la réactivité de la boucle de jeu et du réseau",
+      "usage": "/ping",
+      "permission": "admin"
+    },
+    {
+      "command": "/uptime",
+      "name": "uptime",
+      "description": "Affiche la durée de session active",
+      "usage": "/uptime",
+      "permission": "admin"
+    },
+    {
+      "command": "/meminfo",
+      "name": "meminfo",
+      "description": "Affiche les informations mémoire disponibles du navigateur",
+      "usage": "/meminfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/gpuinfo",
+      "name": "gpuinfo",
+      "description": "Affiche les informations du contexte WebGL actif",
+      "usage": "/gpuinfo",
+      "permission": "admin"
+    },
+    {
+      "command": "/auditcmd",
+      "name": "auditcmd",
+      "description": "Vérifie l'intégrité et le nombre de commandes chargées",
+      "usage": "/auditcmd",
+      "permission": "admin"
+    },
+    {
+      "command": "/findcmd",
+      "name": "findcmd",
+      "description": "Recherche une commande par mot-clé",
+      "usage": "/findcmd <mot_clé>",
+      "permission": "admin"
+    },
+    {
+      "command": "/cmdinfo",
+      "name": "cmdinfo",
+      "description": "Affiche les détails d'une commande spécifique",
+      "usage": "/cmdinfo <nom_commande>",
+      "permission": "admin"
+    },
+    {
+      "command": "/grantall",
+      "name": "grantall",
+      "description": "Accorde toutes les permissions admin à la session",
+      "usage": "/grantall",
+      "permission": "admin"
+    },
+    {
+      "command": "/revokeall",
+      "name": "revokeall",
+      "description": "Révoque les permissions admin supplémentaires",
+      "usage": "/revokeall",
+      "permission": "admin"
+    },
+    {
+      "command": "/lockworld",
+      "name": "lockworld",
+      "description": "Verrouille les modifications du monde pour les non-admins",
+      "usage": "/lockworld <on|off>",
+      "permission": "admin"
+    }
+  ]
+}
